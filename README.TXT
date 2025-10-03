@@ -1,30 +1,18 @@
-TechSupport - the DodgySoft Technical support system.
+1. there's capacity and numbers of entries in a hash map theres also uckets and iteration time so wha i think it is is ome type of storage or some data holer that is made to get things quicker than usual as iteration time seems quite important.
 
-This project is part of the material for the book
 
-   Objects First with Java - A Practical Introduction using BlueJ
-   Seventh edition
-   David J. Barnes and Michael Kölling
+3. with size()
 
-This project is discussed in chapter 6.
+28. it is unable to add since duplicates are not allowed in hashmaps.
+29. it works since keys are unique and can be different even if entry is the same.
+30.containsKey()
+31. it gives an error
+32.keylist();
+33.
+34. arraylist can have duplicates hashmap cant
+both are dynamic(size changes as it grows)
+they store collections
 
-This project aims to implements a technical support system for customers of 
-the DodgySoft software company. Users can describe their software problems and 
-get advice instantly!
-
-The idea is based on Eliza - a famous program described by Joseph Weizenbaum 
-in 1966. (Do a web search for "Eliza" and "Weizenbaum" if you want to know 
-more about this.)
-
-In fact, it is much more primitive than Eliza. But that's enough to match the 
-quality of many software companies' technical support advice...  ;-)
-
-To start this program, create a SupportSystem object and execute the "start" 
-method.
-
-Then start describing your problem by typing in the terminal window.
-
-The purpose of this project is to demonstrate and study library classes, such 
-as ArrayList, HashMap, HashSet, and Random.
-
-This project is only a first, rudimentary step towards the full solution.
+35.no orderarray list can tolerate duplicates while has doesnt so it wont return the same thing twie even if it isnt in the same instance.
+36.use split and it works if not doesnt work.
+37. 
