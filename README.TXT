@@ -16,3 +16,23 @@ they store collections
 35.no orderarray list can tolerate duplicates while has doesnt so it wont return the same thing twie even if it isnt in the same instance.
 36.use split and it works if not doesnt work.
 37. 
+
+43.it only puts them if they are not present yet its like a check to see if the data is there or not.
+44. public void wordcount(){
+    for (String word : count.keySet()) {
+        SYstem.out.println(word + " : " + counts.get(word));
+        
+    }
+}
+
+45. public void wordcount(){
+    for (String word : count.keySet()) {
+        if(!knownword.contains(word)) {
+        SYstem.out.println(word + " : " + counts.get(word));
+        
+        
+        
+        
+46.its not complete at all, it is accurate in terms of classes but that is about it the description of the classes are very vague and don't explain anything at all.
+47.@param,@return@autor@version
+48.@throws,@see, @since

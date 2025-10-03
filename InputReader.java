@@ -16,7 +16,7 @@ public class InputReader
      * Create a new InputReader that reads text from the text terminal.
      */
     public InputReader()
-    {
+    {   //create a new reader(scanner)
         reader = new Scanner(System.in);
     }
 
@@ -30,7 +30,7 @@ public class InputReader
     {
         // print prompt
         System.out.print("> ");         
-        String inputLine = reader.nextLine();
+        String inputLine = reader.nextLine(); // user input
 
         return inputLine;
     }

@@ -36,7 +36,7 @@ public class SupportSystem
         boolean finished = false;
 
         printWelcome();
-
+        // the loop for having the conversation between the user and the tech support agent.
         while(!finished) {
             HashSet<String> input = reader.getInput();
             for (String word : words){

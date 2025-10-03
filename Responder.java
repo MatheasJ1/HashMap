@@ -8,11 +8,11 @@ import java.util.HashMap;
  */
 public class Responder
 {
-    public HashMap<String, String> fillres;
+    public HashMap<String, String> fillres; //declare the hash
     /**
      * Construct a Responder - nothing to do
      */
-    public Responder()
+    public Responder() //constructor
     {
     }
 
@@ -21,7 +21,7 @@ public class Responder
      * @return   A string that should be displayed as the response
      */
     public String generateResponse(String word)
-    {
+    { // if the reponse = word it'll fetch the answer that matches it. if not it'll generate answer.
         if( fillres.equals(word)){
             return fillres.get(word);
         } else {
@@ -29,7 +29,7 @@ public class Responder
         }
     }
 
-    public String pickDefaultResponse(){
+    public String pickDefaultResponse(){ //generated answer when no other answer is given.
         
         return "I don't think I understand, Can you re-explain";
     }
